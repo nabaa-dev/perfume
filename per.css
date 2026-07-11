@@ -12,16 +12,16 @@ h1 {
 
 
 }
-head{
-    background-image:-moz-element()
-
-}
 body{
 background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp8KwbbkiyeHkInLNNzNq2D-z4nU0cEvWVMw&s);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    
+    background-attachment: fixed;
+    margin: 0;
+    padding:0;
+    width:100%;
+    min-height: 100vh;
 }
 .hero{
     display: flex;
